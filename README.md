@@ -98,6 +98,12 @@ In OpenLane / LibreLane, hook chip PDN with
 `vpwrd` on the wrapper instance. Route `vpwra`, `vpump`, and `vhv` onto
 `analog_io`.
 
+## Specifications
+
+Customer-facing electrical specifications are in
+[`doc/CF_DAC_VI8_datasheet.md`](doc/CF_DAC_VI8_datasheet.md). This README is
+the integration and pin reference.
+
 ## Limitations and Open Issues
 
 - Verilog in `hdl/gl/CF_DAC_VI8.v` is a structural wrap around
