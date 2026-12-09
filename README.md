@@ -22,7 +22,7 @@ ports and are routed as signals. Well tap `vnb` is tied inside the wrap.
 
 ```bash
 pip install cf-ipm
-ipm install CF_DAC_VI8 --version 0.2.3
+ipm install CF_DAC_VI8 --version 0.2.4
 ```
 
 Use `hdl/gl/CF_DAC_VI8.v` as the customer blackbox, `layout/lef/CF_DAC_VI8.lef`
@@ -130,4 +130,4 @@ a run returns.
 | 0.2.0 | 2026-09-06 | First unpublished wrap draft. Analog leaf `CF_DAC_VI8_core`; customer `CF_DAC_VI8` exposes chip PDN `vpwr`/`vgnd`. |
 | 0.2.1 | 2026-09-06 | Ship characterized Liberty (`timing/lib`) and an ideal Verilog behavioral model (`verify/beh_model`) for functional sim. |
 | 0.2.2 | 2026-09-26 | Core fill-exclude covers so fillgen does not overwrite the analog. `dac_iout` LEF direction matches the Verilog `inout`. |
-| 0.2.3 | 2026-11-07 | Leaf GDS carries wafflefill so pre-merge density passes, and adds the met3 waffleDrop cover. WaffleDrop still keeps chip fill out of the block. |
+| 0.2.4 | 2026-11-07 | Leaf GDS carries wafflefill so pre-merge density passes, and adds the met3 waffleDrop cover. WaffleDrop still keeps chip fill out of the block. |
